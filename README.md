@@ -1,38 +1,39 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,100:FF4D9D&height=200&section=header&text=Alelí%20Galaz%20Meléndez&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Ingeniería%20Biomédica%20%7C%20USACH&descSize=18&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,100:FF4D9D&height=200&section=header&text=Alel%C3%AD%20Galaz%20Mel%C3%A9ndez&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Biomedical%20Engineering%20%7C%20USACH&descSize=18&descAlignY=58" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C77DFF&center=true&vCenter=true&width=600&lines=Bioinformática+🧬;Análisis+de+datos+📊;Neurobiología+🧠;Transcriptómica+y+neuroimagen" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C77DFF&center=true&vCenter=true&width=650&lines=Bioinformatics;Data+analysis;Neurobiology;Gut+microbiota+%26+depression;Transcriptomics+%26+neuroimaging" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Bioinformática-9D4EDD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Análisis%20de%20datos-FF4D9D?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Neurobiología-C77DFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Bioinformatics-9D4EDD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Analysis-FF4D9D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Neurobiology-C77DFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Gut%20Microbiota-FF85C0?style=for-the-badge" />
 </p>
 
 ---
 
-### 🧬 Sobre mí
+### 🧬 About me
 
-Estudiante de Ingeniería Biomédica en la Universidad de Santiago de Chile 💜
-Me interesa integrar **bioinformática**, **análisis de datos** y **neurobiología** para estudiar procesos como la mielinización y la remielinización a partir de datos de RNA-seq y neuroimagen.
+Biomedical Engineering student at the Universidad de Santiago de Chile 💜
+I'm interested in combining **bioinformatics**, **data analysis** and **neurobiology**. My work includes studying myelination and remyelination using RNA-seq and neuroimaging data, and I'm currently analyzing **gut microbiota in people with depression**.
 
-### 🛠️ Herramientas
+### 🛠️ Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,r,bash,git,github,jupyter&theme=dark" />
 </p>
 
-### 📌 Proyectos
+### 📌 Projects
 
-| Proyecto | Descripción |
+| Project | Description |
 | --- | --- |
-| [🧠 Neuroimaging-Transcriptomics](https://github.com/aleliconstanza/Neuroimaging-Transcriptomics) | Curación de datos y referencias, póster Flux 2026 |
-| [🔬 poster-scb-2026](https://github.com/aleliconstanza/poster-scb-2026) | Referencias del póster sobre remielinización inducida por cuprizona, SCB 2026 |
-| [🧪 esclerosis-rnaseq](https://github.com/aleliconstanza/esclerosis-rnaseq) | Análisis RNA-seq |
-| [⚙️ proyecto-qc-bioinf-aplicada](https://github.com/aleliconstanza/proyecto-qc-bioinf-aplicada) | QC y preprocesamiento de SRR11441020 |
+| [🧠 Neuroimaging-Transcriptomics](https://github.com/aleliconstanza/Neuroimaging-Transcriptomics) | Data curation and references, Flux 2026 poster |
+| [🔬 poster-scb-2026](https://github.com/aleliconstanza/poster-scb-2026) | References for the poster on cuprizone-induced remyelination, SCB 2026 |
+| [🧪 esclerosis-rnaseq](https://github.com/aleliconstanza/esclerosis-rnaseq) | RNA-seq analysis |
+| [⚙️ proyecto-qc-bioinf-aplicada](https://github.com/aleliconstanza/proyecto-qc-bioinf-aplicada) | QC and preprocessing of SRR11441020 |
 
-### 📊 Estadísticas
+### 📊 Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=aleliconstanza&show_icons=true&hide_border=true&bg_color=0d1117&title_color=C77DFF&icon_color=FF4D9D&text_color=E0E0E0" />
@@ -40,7 +41,7 @@ Me interesa integrar **bioinformática**, **análisis de datos** y **neurobiolog
 </p>
 
 <details>
-<summary>📫 Contacto</summary>
+<summary>📫 Contact</summary>
 
 <br>
 
